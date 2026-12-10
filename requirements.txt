@@ -1,0 +1,8 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+joblib>=1.3
+mne>=1.6      # EEG download and preprocessing only
+pooch>=1.8    # used by mne to download PhysioNet files
